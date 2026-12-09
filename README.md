@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Badr, technical support specialist in Montreal" width="100%">
+<img src="assets/banner.svg" alt="Badr-Ed, technical support specialist in Montreal" width="100%">
 
 <br>
 
