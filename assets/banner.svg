@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Badr, technical support specialist in Montreal, building up through systems, networks and security" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Badr-Ed, technical support specialist in Montreal, building up through systems, networks and security" xmlns:c2pa="http://c2pa.org/manifest">
 <style>
 text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 .name{font-size:68px;font-weight:700;fill:#4fd1c5}
@@ -45,7 +45,7 @@ text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <animateMotion dur="5s" repeatCount="indefinite" path="M600 195 L690 135 L770 160 L850 55"/>
 </circle>
 
-<text class="name" x="44" y="108">Badr</text>
+<text class="name" x="44" y="108">Badr-Ed</text>
 <rect x="46" y="124" width="30" height="3" rx="1.5" fill="#4fd1c5">
 <animate attributeName="width" values="30;150;30" dur="6s" repeatCount="indefinite"/>
 </rect>
