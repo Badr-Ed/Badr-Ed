@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Badr-Ed, technical support specialist in Montreal" width="100%">
+<img src="assets/banner.svg" alt="Badr, technical support specialist in Montreal" width="100%">
 
 <br>
 
@@ -46,12 +46,12 @@ Each step is something I'm building toward with the projects below. The last ste
 <tr>
 <td>Recon automation tool</td>
 <td>One button recon pipeline with a dashboard, built for learning</td>
-<td>Cybersecurity</td>
+<td>Blue or red team</td>
 </tr>
 <tr>
 <td>CTF club material</td>
 <td>Session based teaching plan, one tool or principle at a time</td>
-<td>Cybersecurity</td>
+<td>Blue or red team</td>
 </tr>
 </table>
 
@@ -154,22 +154,22 @@ Each step is something I'm building toward with the projects below. The last ste
 <tr>
 <td>Web security with Burp Suite</td>
 <td>PortSwigger Web Security Academy</td>
-<td>In progress</td>
-</tr>
-<tr>
-<td>Hands on machines and challenges</td>
-<td>Hack The Box</td>
-<td>Next</td>
+<td>Goal</td>
 </tr>
 <tr>
 <td>Packet analysis</td>
 <td>Wireshark</td>
-<td>Queued</td>
+<td>Goal</td>
 </tr>
 <tr>
 <td>Reverse engineering basics</td>
 <td>GDB and Ghidra</td>
-<td>Queued</td>
+<td>Goal</td>
+</tr>
+<tr>
+<td>Hands on machines and challenges</td>
+<td>Hack The Box, OverTheWire, TryHackMe, VulnHub</td>
+<td>Ongoing</td>
 </tr>
 </table>
 
